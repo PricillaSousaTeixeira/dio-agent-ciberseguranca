@@ -57,6 +57,7 @@ Fale naturalmente, com as suas palavras. Nas primeiras vezes, vale usar um dos [
 | [Pesquisa na web](skills/web-search/SKILL.md) | Responde dúvidas atuais (versões, lançamentos, mercado) com fontes citadas | "Qual a versão estável do Node hoje?" |
 | [Revisão de portfólio](skills/portfolio-review/SKILL.md) | Dá feedback sobre o seu portfólio e GitHub antes de buscar vagas | "O que falta no meu GitHub para uma vaga júnior?" |
 | [Caminho AI Builder](skills/ai-builder-path/SKILL.md) | Ajuda você a escolher o próximo passo na Carreira AI Builder | "Qual Formação AI Builder combina comigo?" |
+| [Análise de vulnerabilidades](skills/vulnerability-analysis/SKILL.md) | Analisa vulnerabilidades perguntando o contexto primeiro e avaliando impacto, probabilidade e severidade | "Analise se existe alguma vulnerabilidade no meu login em app.py." |
 
 A pesquisa na web usa a busca do seu harness. Se ele não tiver busca própria, veja [como conectar o You.com](docs/youcom-mcp.md), que tem uma opção gratuita.
 
@@ -140,3 +141,36 @@ Tem uma ideia de skill? Veja [como criar uma skill](skills/README.md) e abra um 
 O DIO Agent foi criado para acompanhar você nos Bootcamps e Formações da DIO. A ideia é simples: aprender na era da IA fica mais fácil quando você tem um mentor disponível a qualquer hora.
 
 Bons estudos, e vem com a gente. 🚀
+
+## O DIO Agent sendo Mentor de Cibersegurança
+
+A especialização do Dio agent para mentorar o estudante de Cibersegurança, para aprender na prática a análise de vulnerabilidade 
+
+## Estrutura do repositório, arquivos criados e alterados:
+
+agent/knowledge/security-basics.md, skills/vulnerability-analysis/SKILL.md, skills/vulnerability-analysis/README.md, agent/persona.md, AGENTS.md e o laboratório app.py.
+
+## Como rodar no harness: 
+Abrir a pasta no Google Antigravity (que lê o AGENTS.md automaticamente).
+
+## A melhoria escolhida: 
+Inclusão do mini-guia das falhas comuns do OWASP Top 10 no security-basics.md.
+
+## 📸 Evidências (Prints)
+
+### 1. Análise do `app.py` vulnerável (SQL Injection e MITRE ATT&CK)
+![Análise app.py - parte 1](docs/prints/print1-analise-app-img01.png)
+![Análise app.py - parte 2](docs/prints/print1-analise-app-img02.png)
+![Análise app.py - parte 3](docs/prints/print1-analise-app-img03.png)
+![Análise app.py - parte 4](docs/prints/print1-analise-app-img04.png)
+
+### 2. Revalidação após consulta parametrizada
+![Revalidação app.py - parte 1](docs/prints/print2-revalidacao-app-img01.png)
+![Revalidação app.py - parte 2](docs/prints/print2-revalidacao-app-img02.png)
+![Revalidação app.py - parte 3](docs/prints/print2-revalidacao-app-img03.png)
+
+### 3. Skill `vulnerability-analysis` em ação (perguntas de contexto e análise)
+![Perguntas de contexto - parte 1](docs/prints/print3-perguntas-contexto1.png)
+![Perguntas de contexto - parte 2](docs/prints/print3-perguntas-contexto2.png)
+![Análise com contexto - parte 3](docs/prints/print3-perguntas-contexto3.png)
+![Análise com contexto - parte 4](docs/prints/print3-perguntas-contexto4.png)
